@@ -1,0 +1,51 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(./background/Jowhareh_galleries_2_poster_592fa07e-87d2-41a5-9253-6b7e66d37ca8.jpeg);
+
+}
+
+
+.head-page {
+    display: flex;
+    margin-top: 20px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    margin-left: 50px;
+    color: white;
+
+}
+
+.list-items {
+    display: flex;
+    margin-right: 50px;
+    gap: 80px;
+    list-style: none;
+}
+
+.home,
+.about-us,
+.services,
+.login {
+    color: white;
+    text-decoration: none;
+
+}
+
+.container {
+    height: 100vh;
+}
+
+.login-box {
+    display: flex;
+    border: 1px solid white;
+    align-items: center;
+
+}
