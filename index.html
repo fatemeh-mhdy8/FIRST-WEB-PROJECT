@@ -22,12 +22,21 @@
     </header>
     <div class="container">
         <div class="login-box">
-            <form>
+            <div class="register-login">
+                <input type="radio" id="choose-login" name="toggle">
+                <label for="choose-login" class="choose-login">login</label>
+                <input type="radio" id="choose-register" name="toggle">
+                <label for="choose-register" class="choose-register">register</label>
+            </div>
+            <form class="information">
                 <input type="text" placeholder="ENTER YOUR EMAIL" class="login-email">
                 <input type="password" placeholder="ENTER YOUR PASSWORD" class="login-password">
-                <input type="checkbox" class="loign-checkbox">
-                <label for="loign-checkbox">remember password</label>
-                <button type="submit" class="submit-login">LOG IN</button>
+                <label for="loign-checkbox" class="loign-checkbox">
+                    <input type="checkbox">
+                    remember password
+                </label>
+
+                <button type="submit" id="submit">LOG IN</button>
             </form>
 
         </div>

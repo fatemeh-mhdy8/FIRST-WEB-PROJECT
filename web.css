@@ -40,12 +40,98 @@ body {
 }
 
 .container {
-    height: 100vh;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .login-box {
     display: flex;
-    border: 1px solid white;
+    flex-direction: column;
+    width: 400px;
+    height: 450px;
+    border: 1px solid rgb(255, 192, 203);
+    border-radius: 20px;
     align-items: center;
+    justify-content: center;
+    background-color: rgba(255, 192, 203, 0.479);
+    margin-top: 50px;
 
+}
+
+.register-login {
+    margin-bottom: 100px;
+    justify-content: center;
+    gap: 25px;
+    color: white;
+}
+
+.information {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+input[type="radio"] {
+    display: none;
+}
+
+.choose-login,
+.choose-register {
+    display: inline-block;
+    font-size: 25px;
+    text-align: center;
+    width: 150px;
+    height: 40px;
+    padding: 5px 0px;
+    text-align: center;
+    transition: all 0.3s ease;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#choose-login:checked+.choose-login {
+    background-color: rgb(255, 128, 170);
+}
+
+#choose-register:checked+.choose-register {
+    background-color: rgb(255, 128, 170);
+}
+
+.register-login {
+    margin-top: -20px;
+}
+
+#submit {
+    width: 300px;
+    margin-top: 10px;
+    border: 1px solid rgb(255, 128, 170);
+    background-color: rgb(255, 128, 170);
+    font-size: 20px;
+    color: white;
+    height: 40px;
+    border-radius: 8px;
+}
+
+.login-email,
+.login-password {
+    outline: none;
+    border: none;
+    border-bottom: 1px solid white;
+    height: 25px;
+    background-color: transparent;
+    color: white;
+}
+
+.login-email::placeholder {
+    color: white;
+}
+
+.login-password::placeholder {
+    color: white;
+}
+
+.loign-checkbox {
+    color: white;
 }
