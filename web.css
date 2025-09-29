@@ -56,21 +56,21 @@ body {
     align-items: center;
     justify-content: center;
     background-color: rgba(255, 192, 203, 0.479);
-    margin-top: 50px;
 
 }
 
 .register-login {
-    margin-bottom: 100px;
+    margin-top: 80px;
     justify-content: center;
     gap: 25px;
     color: white;
 }
 
-.information {
+.login-information {
     display: flex;
     flex-direction: column;
     gap: 30px;
+    margin-bottom: 140px;
 }
 
 input[type="radio"] {
@@ -99,9 +99,6 @@ input[type="radio"] {
     background-color: rgb(255, 128, 170);
 }
 
-.register-login {
-    margin-top: -20px;
-}
 
 #submit {
     width: 300px;
@@ -133,5 +130,89 @@ input[type="radio"] {
 }
 
 .loign-checkbox {
+    color: white;
+}
+
+.register-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 200px;
+}
+
+
+.register-box {
+    display: none;
+    margin-bottom: 0px;
+}
+
+.login-box:has(#choose-register:checked) .login-information {
+    display: none;
+
+}
+
+.container:has(#choose-register:checked) .register-box {
+    display: flex;
+
+}
+
+.register-login {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 100px;
+}
+
+#register-submit {
+    margin-bottom: 80px;
+    margin-top: 30px;
+    width: 300px;
+    border: 1px solid rgb(255, 128, 170);
+    background-color: rgb(255, 128, 170);
+    font-size: 20px;
+    color: white;
+    height: 40px;
+    border-radius: 8px;
+}
+
+.first-name,
+.last-name,
+.register-email,
+.register-password,
+.register-password2 {
+
+    width: 300px;
+    height: 25px;
+    outline: none;
+    border: none;
+    border-bottom: 1px solid white;
+    height: 25px;
+    background-color: transparent;
+    color: white;
+}
+
+.agreement {
+    margin-right: 140px;
+    color: white;
+}
+
+.first-name::placeholder {
+    color: white;
+}
+
+.last-name::placeholder {
+    color: white;
+}
+
+.register-email::placeholder {
+    color: white;
+}
+
+.register-password::placeholder {
+    color: white;
+}
+
+.register-password2::placeholder {
     color: white;
 }
